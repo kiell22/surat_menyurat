@@ -1,0 +1,15 @@
+# Ignore environment/config files yang berisi kredensial
+application/config/database.php
+
+# Ignore cache dan log
+application/cache/*
+application/logs/*
+!application/cache/index.html
+!application/logs/index.html
+
+# Ignore uploads jika ada
+uploads/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
